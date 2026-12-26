@@ -1,0 +1,30 @@
+# editors and level tools
+Orama-Interactive/Pixelorama
+LibreSprite/LibreSprite
+piskelapp/piskel
+aseprite/aseprite
+KDE/krita
+mapeditor/tiled
+deepnight/ldtk
+# MCP servers
+abidoo22/Pixelorama-MCP
+CyberIce2077/pixelorama-mcp
+yafeiaa/piskel-mcp-server
+light-vp/pixelart-mcp
+diivi/aseprite-mcp
+asugan/aseprite-mcp-rust
+MalloyTheDev/aseprite-mcp
+willibrandon/pixel-mcp
+nanayax3/krita-mcp
+gimp-mcp/gimp-mcp
+gazure/ldtk-mcp
+Coding-Solo/godot-mcp
+satelliteoflove/godot-mcp
+pixellab-code/pixellab-mcp
+Retro-Diffusion/retro-diffusion-mcp
+# clean-up and packing
+jenissimo/unfake.js
+KohakuBlueleaf/PixelOE
+danielgatis/rembg
+odrick/free-tex-packer
+Comfy-Org/ComfyUI
